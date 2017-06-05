@@ -1,20 +1,20 @@
 # 	PRINCE D. VONLEH 	
 
-PROFILE
+## PROFILE
 Advanced problem solver with close to 5 years of experience supporting business solution software and analyzing IT operations. Striving to utilize my prioritization skills and analytical ability to acquire the goals of your company.
 
-AREAS OF EXPERTISE
+## AREAS OF EXPERTISE
 	Advanced programming and design skill
 	Web content management
 	Landing page development		Project management
 	Business Intelligence Analysis
 	Strong collaboration skills
-TECHNICAL SKILLS
+## TECHNICAL SKILLS
 Languages: C++, Python, Nodejs, HTML, SharePoint, SQL
 Tools: SQL Management Studio, Visual Studio, PyCharm, Jira, Jama, Scrum, Agile Methodology, SNORT
 Operating Systems: Linux (Ubuntu), Windows XP, 7, 10
 
-PROFESSIONAL EXPERIENCE	
+## PROFESSIONAL EXPERIENCE	
 Clean Harbors	Norwell, MA
 MIS Intern	January 2017 - Present
 As a Clean Harbors M.I.S. Intern, the primary responsibilities are to ensure information management solutions that support enterprise-wide strategies operate at peak efficiencies; and provide analysis, consultation and coordination through relevant personnel to implement and maintain planning related to effective use of technology related to products and services.
@@ -29,7 +29,7 @@ As a Business Technology intern, I was able to develop a proficient SharePoint s
 •	Deploy new capabilities including Web Parts, Solutions and Applications to the SharePoint Servers.
 •	Work with a dispersed team of systems administrators, engineers, managers, and customers. Administrator will perform duties on a normal business day schedule with some flexibility for start time. Administrator may be assigned to a location remote from the server facility
 
-Bridgewater State University
+## Bridgewater State University
 Information Security Analyst Intern	Bridgewater, MA
 Sept. 2016 – December 2016
 As an Information Security Analyst I assisted the Information Technology Division with analysis of risk within the context of threat, vulnerabilities, impact and suitable countermeasures. The internship enhanced my interpersonal and technical skills by working with staff from various areas within the Information Technology Division.
@@ -37,7 +37,7 @@ As an Information Security Analyst I assisted the Information Technology Divisio
 •	Engages in communication, marketing and information security awareness to the campus community.
 •	Conduct vulnerability assessments of software applications and technologies and also investigate new technologies to increase cyber security resilience or decrease operational costs of the university.
 
-Boston Financial Data Services	Quincy, MA
+## Boston Financial Data Services	Quincy, MA
 Core Processing Associate	June 2014 – January 2016
 As a Core Processing Associate, I was responsible for providing transaction processing services with a customer-focused approach; Working as part of a team focused on providing proactive and innovative solutions to customers. 
 •	Process and quality check shareholder transactions with a high degree of accuracy. 
@@ -45,11 +45,11 @@ As a Core Processing Associate, I was responsible for providing transaction proc
 •	Identify and document any procedural gaps or procedural changes. 
 •	Research transaction requests to ensure adherence to legal and procedural standards. Communicate with internal customers both on the phone and through email. 
 
-EDUCATION	
+## EDUCATION	
 Bridgewater State University
 Bachelor of Science Computer Science	Bridgewater, MA
 
-	Awards and Achievements
+	* Awards and Achievements
 Bruce Bartlett ’68 Endowed Scholar	
 May 2016
 
@@ -58,8 +58,8 @@ Associate of Science Computer Science
 Quincy, MA
 
 	
-CERTIFICATIONS
-	Python Developer 
-	WordPress 		Spreadsheet Basics
-	Developmental Tools
+## CERTIFICATIONS
+	* Python Developer 
+	* WordPress 		* Spreadsheet Basics
+	* Developmental Tools
 
