@@ -4,7 +4,7 @@
 Advanced problem solver with close to 5 years of experience supporting business solution software and analyzing IT operations. Striving to utilize my prioritization skills and analytical ability to acquire the goals of your company.
 
 ## AREAS OF EXPERTISE
-	Advanced programming and design skill
+	``Advanced programming and design skill
 	Web content management
 	Landing page development		Project management
 	Business Intelligence Analysis
